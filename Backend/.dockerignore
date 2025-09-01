@@ -1,0 +1,31 @@
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore distribution / build files
+*.db
+*.egg-info/
+dist/
+build/
+
+# Ignore archives
+*.zip
+*.tar
+*.gz
+
+# Ignore git and IDE files
+.git/
+.gitignore
+.DS_Store
+.vscode/
+.idea/
+
+# Ignore Docker files (except Dockerfile itself)
+.dockerignore
+docker-compose.yml
